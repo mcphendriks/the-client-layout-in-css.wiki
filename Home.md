@@ -11,6 +11,6 @@ tekst
  - [Testen](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Testen)
 
 `Navigeer door repository!`
-- [Code HTML](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/index.html)
-- [Code CSS](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/styles/style.css)
-- [Issues](https://github.com/mcphendriks/Profile-card-Michelle/issues)
+- [Code HTML](https://github.com/mcphendriks/the-client-layout-in-css/blob/main/index.html)
+- [Code CSS](https://github.com/mcphendriks/the-client-layout-in-css/blob/main/styles/style.css)
+- [Issues](https://github.com/mcphendriks/the-client-layout-in-css/issues)
