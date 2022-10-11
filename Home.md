@@ -4,11 +4,11 @@
 tekst
 
 `Navigeer door de wiki!`
- - [Analyseren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Analyseren)
- - [Ontwerpen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Ontwerpen)
- - [Bouwen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Bouwen)
- - [Integreren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Integreren)
- - [Testen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Testen)
+ - [Analyseren](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Analyseren)
+ - [Ontwerpen](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Ontwerpen)
+ - [Bouwen](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Bouwen)
+ - [Integreren](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Integreren)
+ - [Testen](https://github.com/mcphendriks/the-client-layout-in-css/wiki/Testen)
 
 `Navigeer door repository!`
 - [Code HTML](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/index.html)
