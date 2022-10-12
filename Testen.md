@@ -15,4 +15,7 @@ Tijdens de testfase viel mij wanneer ik niet de juiste hoeveel area's gebruikt d
       "footer footer footer"
     }`
 
+<img width="300" alt="Screenshot 2022-10-12 at 11 47 02" src="https://user-images.githubusercontent.com/106346778/195310518-129b220f-50e6-44ee-baf3-5ee589054f1b.png">
+
+
 
