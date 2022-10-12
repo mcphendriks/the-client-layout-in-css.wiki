@@ -44,7 +44,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 04" src="https://user-images.githubusercontent.com/106346778/195301026-cad914dd-4e8d-4adf-b35e-1d7df085fb66.png">
 
-**Basic-layout 2:**
+**Basic-layout 1:**
 header: blue
 Main: pink
 Nav: yellow
@@ -52,7 +52,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 08" src="https://user-images.githubusercontent.com/106346778/195301029-73f68ada-d072-4b12-b8c3-ca4a6702ae87.png">
 
-**Basic-layout 1:**
+**Basic-layout 2:**
 header: blue
 Main: pink
 Nav: yellow
