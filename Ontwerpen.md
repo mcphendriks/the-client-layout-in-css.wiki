@@ -7,6 +7,9 @@ _De onderstaande afbeeldingen zijn onderverdeeld in het grid met afwijkende kleu
 gedrag critrea:
 Methodisch Handelen: Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
 
+Tijdens het maken van de deeltaak "Lay-out in CSS" 9 grid lay-outs uitgewerkt. De analysefase heb ik gebruikt gemaakt van de link waarin alle informatie werd weergegeven. Deze informatie was lastig te begrijpen omdat ik niet wist waar ik moest beginnen. Vervolgens heb ik gebruikt gemaakt van youtube waarbij alles veel duidelijker werd en heb ik de "Complete Guide To Grid" nogmaals gelezen. Hierdoor werd het duidelijk dat ik de grid-template-areas moest gebruiken en dat dit de makkelijkste manier was. Ik merk dat ik het begrijpen van de logica nog erg lastig vindt, maar het is mij wel gelukt om de grid-lay outs te maken met de area's. [Basic grid-layouts](https://github.com/mcphendriks/the-client-layout-in-css/tree/main/src/basic)
+
+
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 52 43" src="https://user-images.githubusercontent.com/106346778/195297528-19409b99-45e2-420d-abd4-c8d08c82498d.png">
 
