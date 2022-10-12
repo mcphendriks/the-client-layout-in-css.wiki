@@ -28,7 +28,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 26" src="https://user-images.githubusercontent.com/106346778/195299015-3bd3fcac-6b98-4e3b-9fb5-dd54a81ce8a5.png">
 
-**Basic-layout 9:**
+**Basic-layout 6:**
 header: blue
 Main: pink
 Nav: yellow
@@ -36,7 +36,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 34" src="https://user-images.githubusercontent.com/106346778/195301021-cbe88032-ddcd-4272-9022-ecfcd3f243a7.png">
 
-**Basic-layout 9:**
+**Basic-layout 8:**
 header: blue
 Main: pink
 Nav: yellow
@@ -44,7 +44,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 04" src="https://user-images.githubusercontent.com/106346778/195301026-cad914dd-4e8d-4adf-b35e-1d7df085fb66.png">
 
-**Basic-layout 9:**
+**Basic-layout 2:**
 header: blue
 Main: pink
 Nav: yellow
@@ -52,7 +52,7 @@ Footer: black
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 08" src="https://user-images.githubusercontent.com/106346778/195301029-73f68ada-d072-4b12-b8c3-ca4a6702ae87.png">
 
-**Basic-layout 9:**
+**Basic-layout 1:**
 header: blue
 Main: pink
 Nav: yellow
