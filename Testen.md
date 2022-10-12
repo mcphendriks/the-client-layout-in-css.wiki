@@ -1,6 +1,6 @@
 **In de testfase beschrijf wat mij opviel tijdens het testen.**
 
-Tijdens de testfase viel mij wanneer ik niet de juiste hoeveel area's gebruikt dat het niet goed werd uitgelijnd. 
+Tijdens de testfase viel mij wanneer ik niet de juiste hoeveel area's gebruikt dat de (footer) niet goed werd uitgelijnd. 
 
       `body {
       display: grid;
