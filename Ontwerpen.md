@@ -5,6 +5,9 @@ _De onderstaande afbeeldingen zijn onderverdeeld in het grid met afwijkende kleu
  Bij elke schets staat een korte uitleg hoe je code werkt.
  Al je werk te bekijken is via GitHub pages;
 
+Methodisch Handelen: Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
+
+
 
 
 
