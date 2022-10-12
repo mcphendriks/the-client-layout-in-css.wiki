@@ -3,6 +3,8 @@ In onderstaande afbeelding worden negen basic layouts verschillende layouts weer
 _De onderstaande afbeeldingen zijn onderverdeeld in het grid met afwijkende kleur, zodat ik de grid-template-areas beter kan bepalen._  
 
  Bij elke schets staat een korte uitleg hoe je code werkt.
+ Al je werk te bekijken is via GitHub pages;
+
 
 
 
