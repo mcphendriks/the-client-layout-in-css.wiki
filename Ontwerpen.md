@@ -19,3 +19,6 @@ _De onderstaande afbeeldingen zijn onderverdeeld in rows en Colums, zodat ik de 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 12" src="https://user-images.githubusercontent.com/106346778/195301031-b57096f0-ee0d-44a0-9eac-040081b94a46.png">
 
 <img width="300" alt="Screenshot 2022-10-12 at 10 49 18" src="https://user-images.githubusercontent.com/106346778/195301034-f038703f-16a6-4956-a002-457d0d086d03.png">
+
+<img width="300" alt="Screenshot 2022-10-12 at 11 09 58" src="https://user-images.githubusercontent.com/106346778/195301784-162527cd-f0cd-4773-82fe-a3d7b28b53e1.png">
+
